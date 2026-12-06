@@ -5,9 +5,9 @@
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
-// Sunday after a $3.79B liquidation weekend: portfolios are melting,
-// and the melting face beat six rival glyphs in judged duels.
-const TEXT = "🫠";
+// Sunday after a $3.79B liquidation weekend: the tape is shredded,
+// and toilet paper is the market's only soft landing.
+const TEXT = "🧻";
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 
 mkdirSync(outDir, { recursive: true });
